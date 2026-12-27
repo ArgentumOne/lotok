@@ -7,6 +7,7 @@ The app interface is in Russian.
 put the file in a permanent folder and open it. On first launch the app offers to create shortcuts.
 
 - See the sheet before printing: several pages per sheet, booklet, poster, two-sided printing, watermark.
+- Drag, resize and rotate pictures on the sheet, or build a collage from several photos.
 - Opens PDF, images and text, plus Word, Excel and PowerPoint files if Microsoft Office is installed.
 - Its own print progress window with ink levels instead of the Canon one.
 - Color, white and black themes.

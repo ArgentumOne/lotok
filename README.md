@@ -1,20 +1,22 @@
-# Лоток
+# Lotok
 
-Современное окно печати для Canon PIXMA MG2440 (драйвер MG2400 series) на Windows 10 и 11.
+A modern print window for the Canon PIXMA MG2440 (MG2400 series driver) on Windows 10 and 11.
+The app interface is in Russian.
 
-**Скачать:** [Lotok.exe](https://github.com/ArgentumOne/lotok/releases/latest/download/Lotok.exe). Установка не нужна:
-положите файл в постоянную папку и откройте. При первом запуске программа предложит сделать ярлыки.
+**Download:** [Lotok.exe](https://github.com/ArgentumOne/lotok/releases/latest/download/Lotok.exe). No installation needed:
+put the file in a permanent folder and open it. On first launch the app offers to create shortcuts.
 
-- Лист виден до печати: несколько страниц на листе, брошюра, плакат, двусторонняя печать, водяной знак.
-- Открывает PDF, картинки и текст, а Word, Excel и PowerPoint - если установлен Microsoft Office.
-- Своё окно хода печати с остатком чернил вместо окна Canon.
-- Цветная, белая и чёрная темы.
-- Обновляется сама. Каждое обновление подписано и проверяется перед установкой.
+- See the sheet before printing: several pages per sheet, booklet, poster, two-sided printing, watermark.
+- Opens PDF, images and text, plus Word, Excel and PowerPoint files if Microsoft Office is installed.
+- Its own print progress window with ink levels instead of the Canon one.
+- Color, white and black themes.
+- Updates itself. Every update is signed and verified before it is installed.
 
-Файлы и настройки остаются на компьютере. В интернет программа ходит только за обновлениями на эту страницу.
+Your files and settings stay on your computer. The app goes online only to get updates from this page.
 
-Программа не подписана сертификатом, поэтому Windows может предупредить о неизвестном издателе.
-Нужен установленный драйвер Canon. Программа неофициальная и не связана с Canon.
-Использует Qt (PySide6, LGPL), PDFium и шрифт Golos Text (OFL).
+The app is not signed with a code-signing certificate, so Windows may warn about an unknown publisher.
+The Canon driver must be installed. This is an unofficial app, not affiliated with Canon.
+Uses Qt (PySide6, LGPL), PDFium and the Golos Text font (OFL).
 
-**Удалить:** выключите всё в «Ещё», «Быстрый доступ», закройте программу и удалите `Lotok.exe` и папку `%APPDATA%\Lotok`.
+**To remove:** turn everything off in «Ещё» (More) → «Быстрый доступ» (Quick access), close the app, then delete `Lotok.exe`
+and the `%APPDATA%\Lotok` folder.
